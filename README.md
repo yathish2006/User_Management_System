@@ -74,9 +74,10 @@ User-Management-System
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<https://github.com/yathish2006>/<repository-name>.git
+git clone https://github.com/yathish2006/User_Management_System.git
 
-cd <repository-name>
+cd User_Management_System
+
 ```
 
 ---
@@ -100,6 +101,7 @@ venv\Scripts\activate
 Install dependencies.
 
 ```bash
+cd backend
 pip install -r requirements.txt
 ```
 
@@ -183,13 +185,21 @@ http://localhost:3000
 ### Dashboard
 
 ![Dashboard](image.png)
+---
+
 ![Dashboard](image-4.png)
+---
+
 ### Add User
 
 ![Add User](image-1.png)
+---
+
 ### Card View
 
 ![Card View](image-2.png)
+---
+
 ### Grid View
 
 ![Grid View](image-3.png)
